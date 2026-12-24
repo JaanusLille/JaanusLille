@@ -1,9 +1,11 @@
 # Hi, I'm Jaanus 
 
 Full-stack software engineer based in Estonia. 
+
 Building tools that make live data easier to work with, from industrial machine dashboards to geospatial video.
 
 One project I've worked on is the QGIS Full Motion Video plugin. 
+
 I added live MPEG-TS streaming over UDP to the [QGIS Full Motion Video plugin](https://gitlab.com/JaanusLille/qgis_fmv), supporting streams with or without embedded KLV metadata.
 
 
