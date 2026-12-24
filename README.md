@@ -41,6 +41,13 @@ I added live MPEG-TS streaming over UDP to the [QGIS Full Motion Video plugin](h
 
 ![My GitHub contribution streak](https://streak-stats.demolab.com/?user=JaanusLille&theme=dark)
 
+## GitLab Activity
+
+[![View my GitLab activity](https://img.shields.io/badge/GitLab-View_my_activity-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/JaanusLille)
+
+**Featured project:** [QGIS Full Motion Video](https://gitlab.com/JaanusLille/qgis_fmv)  
+I added support for live MPEG-TS streaming over UDP, with or without embedded KLV metadata.
+
 ### Random Dev Quote
 
 ![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
