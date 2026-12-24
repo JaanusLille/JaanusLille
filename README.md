@@ -9,7 +9,7 @@ I added live MPEG-TS streaming over UDP to the [QGIS Full Motion Video plugin](h
 
 ## Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/jaanus-lille/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/jaanus-lille/)
 
 ## Tech Stack
 
